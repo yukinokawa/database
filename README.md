@@ -1,6 +1,6 @@
 # Database
 
-데이터베이스 수업 과제, 점수 합이 큰 데이터를 찾는 top-k query를 Python으로 구현
+데이터베이스 프로젝트, 점수 합이 큰 데이터를 찾는 top-k query를 Python으로 구현
 
 | 프로젝트 | 내용 | 핵심 개념 | 시기 |
 |:---|:---|:---|:---|
@@ -48,7 +48,6 @@ python3 DO_NOT_MODIFY_get_top1.py
 
 ## 폴더 구조
 
-파일 이름이 `DO_NOT`으로 시작하는 실행 코드와 데이터(`.txt`)는 수업에서 제공받았습니다.
 
 ```text
 database/
