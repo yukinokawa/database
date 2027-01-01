@@ -34,6 +34,7 @@ database/
 │   └── uid_values.txt              # 수업에서 제공한 데이터
 └── topk-query/
     ├── topk.py                     # Fagin, TA, NRA 구현
+    ├── images/                     # 결과 그래프
     ├── DO_NOT_SUBMIT_..._ZERO.py   # 수업에서 제공한 실행 코드
     ├── sorted_score_0~9.txt        # 수업에서 제공한 차원별 정렬 데이터
     └── score.txt                   # 수업에서 제공한 전체 데이터
